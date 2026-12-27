@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "kit_name": "california-shelter-autonomy-kit",
+  "jurisdiction_code": "US-CA",
+  "jurisdiction_name": "California (SF & LA)",
+  "last_verified": "2026-12-27",
+  "license": "CC0-1.0",
+  "audio_consent_rule": "ALL-PARTY (Cal. Penal Code § 632) — DO NOT secretly audio-record; enforce written/portal records.",
+  "advocacy_contact": "Disability Rights California (DRC): 800-776-5746 | disabilityrightsca.org",
+  "housing_statutes": [
+    "FEHA Source-of-Income (Cal. Gov't Code § 12955(p)) & Unruh Civil Rights Act (Cal. Civ. Code § 51) — vouchers/subsidies protected statewide",
+    "SF HSH (Department of Homelessness & Supportive Housing) & LAHSA Project Homekey / non-congregate single-room ADA RA",
+    "CMS HCBS Settings Rule (42 CFR § 441.301(c)(4)(vi)(B)) — anti-bunk-bed, lockable-door, roommate-choice & privacy floor",
+    "FHA (42 U.S.C. § 3604(f)(3)(B)) & Cal. Gov't Code § 12955 — single-room RA countering peer harassment/bullying"
+  ],
+  "psych_and_ai_statutes": [
+    "LPS Act (Cal. Welf. & Inst. Code §§ 5150, 5250, 5328) & Riese v. St. Mary's Hosp., 209 Cal. App. 3d 1303 (1989) — judicial capacity hearing before non-emergency antipsychotics",
+    "Cal. Prob. Code § 4670 — Advance Health Care Directive (AHCD) & psychiatric refusal instructions",
+    "AB 316 (Cal. Civ. Code § 1714.46, eff. Jan. 1, 2027) — bars defendants from blaming AI harm on the AI system alone (non-delegable liability)",
+    "AB 3030 (Cal. Health & Safety Code § 1339.75) — generative-AI patient communication disclosures & human contact instructions",
+    "Cal. Health & Safety Code § 123111 — 250-word statutory patient addendum attached to every disputed record release"
+  ],
+  "education_and_sdma_statutes": [
+    "Luna Perez v. Sturgis Public Schools, 598 U.S. 142 (2023) & 34 CFR § 300.530(e)(1)(ii) — direct ADA damages + IEP-failure MDR bar",
+    "AB 1663 (Cal. Welf. & Inst. Code § 21000) — California Supported Decision-Making Act (anti-guardianship floor at age 18)"
+  ],
+  "employee_non_indemnification": "Cal. Gov't Code §§ 825, 995.2 — denies public-entity defense/indemnification for actual fraud, corruption, or actual malice; MBC/BRN/BBS individual licensure complaints.",
+  "whistleblower_pathway": "California False Claims Act (Cal. Gov't Code § 12650 et seq.) — 15%–33% (intervened) or 25%–50% (non-intervened!) of treble damages including municipal/county HSH/LAHSA contract fraud (file UNDER SEAL via qui tam counsel BEFORE public disclosure!).",
+  "decision_matrix": [
+    {
+      "scenario": "Bunk-bed group house / peer bullying / open private room denied",
+      "hook": "42 CFR § 441.301(c)(4)(vi)(B) + FHA § 3604(f)(3)(B) + FEHA",
+      "channels": "Written Single-Room RA + roommate-choice demand; copy DRC",
+      "evidence": "Written request, open-room log, peer-incident timeline"
+    },
+    {
+      "scenario": "Unruh/FEHA voucher refusal (SF / LA)",
+      "hook": "Cal. Gov't Code § 12955(p) + Civ. Code § 51",
+      "channels": "Preserve screenshot evidence; consult counsel on CRD immediate right-to-sue",
+      "evidence": "Listing, written voucher inquiry, refusal text/email"
+    },
+    {
+      "scenario": "Posted menu vs. served meal / contractor skimming",
+      "hook": "Local HSH/LAHSA contract + Cal. Gov't Code § 12650 (up to 50%!)",
+      "channels": "Sealed qui tam counsel BEFORE public disclosure + meal log",
+      "evidence": "Posted menu PDF, dated tray photos, headcount notes"
+    },
+    {
+      "scenario": "LPS/5150 hold, Riese refusal, or AI-generated chart fabrication",
+      "hook": "Riese + AB 316 (eff. Jan. 1, 2027) + AB 3030 + H&S § 123111",
+      "channels": "Request Riese hearing + AI raw-input audit + 250-word addendum",
+      "evidence": "AHCD, ASTM E2147-18 request, written Statement of Disagreement"
+    },
+    {
+      "scenario": "K-12 1:1 IA baiting or guardianship push",
+      "hook": "Perez v. Sturgis + 34 CFR § 300.530(e)(1)(ii) + AB 1663",
+      "channels": "Written MDR objection + T-60m hold + SDMA transition notice",
+      "evidence": "IEP failure log, prior notices, credit-bearing diploma tracker"
+    }
+  ],
+  "companion_google_doc": "https://docs.google.com/document/d/13ArwHyB38XQgXTOofUtVdvCF-nc7xuLtR7BkFumgbxk/edit",
+  "companion_pages_url": "https://xrw3331.github.io/california-shelter-autonomy-kit/"
+}
