@@ -15,7 +15,8 @@
 - [4. School Anti-Baiting & SDMA](templates/04-school-anti-baiting-and-sdma.md)
 - [5. Staff Liability & Fraud OPSEC](templates/05-staff-liability-and-whistleblower-opsec.md)
 - [6. Zero-Battery Wallet Card](templates/06-printable-zero-battery-wallet-card.md)
+- [7. Hospital SB 1152 Discharge & Anti-R&B-Loan Notice](templates/07-sb1152-hospital-discharge-and-anti-rb-loan-notice.md)
 
 ## Companion Hubs
-- [Universal Institutional Autonomy Shield v2.2](https://xrw3331.github.io/institutional-autonomy-shield/)
+- [Universal Institutional Autonomy Shield v2.5](https://xrw3331.github.io/institutional-autonomy-shield/)
 - [NYC Shelter Rights Kit v4.2](https://xrw3331.github.io/nyc-shelter-rights-kit/)
