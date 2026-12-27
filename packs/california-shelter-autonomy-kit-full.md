@@ -249,5 +249,156 @@ Signed: ________________________   Date: [YYYY-MM-DD]
 +----------------------------------------------------------------------+
 ```
 
+
+---
+
+# California Hospital Homeless-Discharge (`SB 1152`) & Anti-Room-and-Board-Loan Notice (`CC0-1.0`)
+
+> **Public-Domain (`CC0-1.0`) Blank Template** — General statutory information only, not individualized legal or medical advice. Fill `[BRACKETED]` fields offline. **All-Party Audio Alert (`Cal. Penal Code § 632`):** Do NOT secretly audio-record hospital discharge conversations in California — hand over or email this written notice instead.
+
+```text
+SUBJECT: WRITTEN SB 1152 HOMELESS-DISCHARGE PROTOCOL REQUEST & REFUSAL OF ROOM-AND-BOARD LOANS / SSI ASSIGNMENTS
+
+DATE: [YYYY-MM-DD]
+TO: [HOSPITAL DISCHARGE PLANNER / CASE MANAGEMENT / RISK MANAGEMENT EMAIL]
+FROM: [YOUR NAME]   WRITTEN-ONLY EMAIL: [YOUR EMAIL]
+
+1. CATEGORICAL REFUSAL OF "ROOM-AND-BOARD LOANS," DEBIT-CARD SURRENDER & SSI ASSIGNMENTS:
+   I DO NOT agree to sign any promissory note, deferred-rent "room-and-board loan," bridge IOU, Direct Express / debit-card surrender, representative-payee transfer, or assignment of future SSI, SSDI, CAPI, or backpay funds in exchange for a post-discharge bed.
+   - Under 42 U.S.C. §§ 407(a) and 1383(d)(1) (Philpott v. Essex County Welfare Bd., 409 U.S. 413), SSI/Social Security benefits are federally exempt from assignment, levy, and creditor attachment.
+   - Under SSA POMS SI 01120.220, informal or unverified "loans" for shelter trigger up to a one-third In-Kind Support and Maintenance (ISM) cut to monthly SSI unless strict bona fide repayment terms exist.
+   - Under California Financing Law (Cal. Fin. Code § 22000), unlicensed operators may not engage in consumer lending.
+
+2. REFUSAL OF UNLICENSED DISGUISED-CARE FACILITIES (Cal. Health & Safety Code §§ 1262.5(n), 1502, 1508):
+   If my discharge plan calls for medication assistance, observation, or personal care/supervision, I request placement strictly in a CDSS/DHCS-licensed setting or CalAIM Recuperative Care / Short-Term Post-Hospitalization Housing program — NOT an unlicensed private "room and board" operating as a disguised Adult Residential Facility (ARF).
+
+3. MANDATORY SB 1152 PRE-DISCHARGE PROTOCOL & WRITTEN LOG (Cal. Health & Safety Code § 1262.5(o)-(q); CDPH AFL 19-01):
+   Before discharge, please document in writing and provide me a copy of:
+   (a) treating physician's determination of clinical stability and post-discharge medical instructions;
+   (b) offered meal and weather-appropriate clothing (if needed);
+   (c) necessary prescriptions / onsite outpatient medication supply & follow-up referral;
+   (d) infectious-disease screening / vaccination offers & health-coverage enrollment assistance;
+   (e) offered transportation to an agreed safe post-discharge destination within 30 minutes or 30 miles; and
+   (f) the SB 1152 homeless-patient discharge log entry listing my exact destination address and license/program status.
+
+4. MEDICARE FREEDOM OF CHOICE & FINANCIAL-CONFLICT DISCLOSURE (42 CFR § 482.43(c)(6)-(8)):
+   Please provide a written list of ALL available qualified post-discharge providers/programs and disclose in writing whether this hospital or any staff member holds any financial, lease, bed-guarantee, or referral interest in any recommended room-and-board operator (Cal. Health & Safety Code § 445).
+
+Please send ALL discharge plans, provider lists, and disclosures strictly in writing to [YOUR EMAIL].
+
+Signature: [YOUR NAME]   Date: [YYYY-MM-DD]
+```
+
+
+---
+
+# Blank ER Assistive-Phone Retention, Clean Valuables Custody, Anti-Coercive-Catheterization / Toileting-Privacy & Youth Psychiatric-Objection Notice (`CC0-1.0`)
+
+> **Disclaimer:** Public-domain (`CC0-1.0`) general statutory template with blank `[BRACKETED]` fields — **not individualized legal or medical advice**. Verify local statutes and witnessing rules before use. **All-Party Wiretap Notice:** In all-party consent states (`CA`, `IL`, `MA`, `MD`, `MI`, `PA`, `WA`, etc.), do **NOT** secretly audio-record — enforce written/typed `ADA` effective communication (`28 CFR §§ 35.160, 36.303`). Keep a laminated zero-battery wallet card separate from your phone.
+
+---
+
+## Copy-Paste Written Hospital / ED / Youth-Intake Notice (Three Modular Parts — Delete Any Part Not Needed)
+
+```text
+PROCEDURAL POSTURE: WRITTEN ACCESSIBILITY, PATIENT-PROPERTY, BODILY-AUTONOMY & STATUTORY-RIGHTS NOTICE
+(NON-COMPLAINT / ALL JUDICIAL & STATUTORY REMEDIES RESERVED)
+
+DATE: [YYYY-MM-DD HH:MM]
+TO: Charge Nurse / Attending Physician / Risk Management / Patients' Rights Advocate (PRA)
+FACILITY: [HOSPITAL / ED / UNIT NAME]
+FROM: [PATIENT FULL NAME OR INITIALS]   WRITTEN-ONLY EMAIL: [EMAIL]   SMS-ONLY TEL: [PHONE]
+EXTERNAL ADVOCATE / DESIGNATED AGENT: [NAME & TEL]   P&A AGENCY (ndrn.org): [STATE P&A TEL]
+
+========================================================================
+PART A — ASSISTIVE-PHONE RETENTION, CLEAN RIGID VALUABLES POUCH &
+         MISSING-DEVICE FREEZE (ADA; WIC §§ 5156, 5170.5, 5325–5326)
+========================================================================
+1. NO BLANKET "NO PHONES IN THE ER" CONFISCATION:
+   My mobile device serves as my ADA auxiliary written-communication aid,
+   medical-record/directive viewer, and safety contact tool (28 CFR §§ 35.160,
+   36.303; ACA § 1557; 42 CFR § 482.13). Blanket ward policies confiscating
+   phones without an INDIVIDUALIZED, clinician-charted "good cause" safety
+   finding (e.g., Cal. Welf. & Inst. Code § 5326; 9 CCR §§ 865.2, 865.5;
+   22 CCR §§ 70707, 71507; NY MHL § 33.07) are unlawful. Even during any
+   authorized hold, provide at least TWO (2) confidential completed calls
+   within three (3) hours (e.g., Cal. WIC § 5170.5) and immediate, non-deniable
+   access to the Patients' Rights Advocate (PRA) / P&A agency.
+
+2. CLEAN RIGID SERIALIZED VALUABLES POUCH (NEVER SOILED-SHOE BAGS):
+   If an individualized written safety order requires temporary storage,
+   seal electronics SEPARATELY in a clean, dry, rigid, serialized,
+   tamper-evident valuables pouch with dual-signed intake receipt/photo hash
+   (Cal. WIC § 5156; Cal. Civ. Code §§ 1815, 1852; NY MHL § 33.07(c)).
+   DO NOT commingle electronics with mud-covered/soiled footwear, wet garments,
+   or biohazard items. (Patient may power device OFF prior to sealing.)
+
+3. "LOST" / UNACCOUNTED DEVICE FREEZE:
+   If my phone is reported "lost" or missing upon wake-up without an unbroken,
+   dual-signed custody chain log, I FREEZE all non-emergency discharge, AMA,
+   room-and-board loan, or medication-change signatures pending PRA notice,
+   written incident number, T-60m corridor/property-room CCTV preservation,
+   and bailee replacement/loss documentation.
+
+========================================================================
+PART B — DV-SURVIVOR TOILETING PRIVACY (NPSG.15.01.01) & REFUSAL OF
+         COERCIVE / UNINDICATED URETHRAL CATHETERIZATION
+========================================================================
+1. LEAST-RESTRICTIVE TOILETING PRIVACY (NO PUNITIVE 1:1 WATCH):
+   Unless a licensed physician enters a contemporaneous, validated imminent
+   suicide-attempt risk order (Joint Commission NPSG.15.01.01; 42 CFR
+   § 482.13(c)(1)-(3), (e)), I object to direct visual 1:1 staff observation
+   of urination or defecation — particularly following a domestic-violence or
+   defensive-injury encounter. Use least-restrictive anti-ligature privacy or
+   door-outside verbal check-ins rather than invasive direct visual watching.
+
+2. INFORMED REFUSAL OF COERCIVE / CONVENIENCE CATHETERIZATION:
+   Difficulty voiding on a supine bedpan or while directly watched is a normal
+   postural/autonomic response — NOT a valid clinical indication for urethral
+   catheterization. Before ANY catheterization request:
+   (a) Offer an upright bedside commode or private restroom transfer (unless
+       a specific physician strict-immobilization order is charted);
+   (b) Perform a NON-INVASIVE portable bladder-ultrasound (PVR) volume scan;
+   (c) Enter a licensed prescriber order meeting CDC HICPAC CAUTI Guideline
+       (Category IB) — never as a substitute for nursing care or compliance.
+   Threatening catheterization for bedpan/watched-voiding difficulty is
+   coercive abuse violating 42 CFR § 482.13(b)(2),(c)(2),(e), 38 CFR § 17.32
+   (VA facilities), and state informed-consent law (e.g., Va. Code § 54.1-2981;
+   NY PHL §§ 2803-c, 2805-d). Unconsented insertion triggers medical-battery
+   and CMS Hospital-Acquired Condition / CAUTI non-payment scrutiny
+   (42 U.S.C. § 1395ww(d)(4)(D), (p)).
+
+========================================================================
+PART C — YOUTH (AGES 14–17) OBJECTION TO COERCED "VOLUNTARY" PSYCHIATRIC
+         ADMISSION & ANTI-GUARDIANSHIP-FARMING QUARANTINE
+========================================================================
+1. FORMAL MINOR OBJECTION & COUNSEL TRACK:
+   A "voluntary" psychiatric admission signed under parental threat of police,
+   arrest, or home lockout is NOT voluntary assent (Parham v. J.R., 442 U.S.
+   584). For minors age 14+, invoke statutory objection rights immediately:
+   - Virginia: Va. Code §§ 16.1-338, 16.1-339, 16.1-341 (independent CSB
+     24-hour evaluator, court-appointed counsel, J&DR judicial hearing);
+   - California: Cal. WIC § 6002.15 (In re Roger S. independent clinical review);
+   - New York: NY MHL § 9.13(b) / MHLS notification.
+   Provide a private, custodian-free clinical interview immediately.
+
+2. MEDICAID UNDER-21 INDEPENDENT TEAM CON & RECORD QUARANTINE:
+   Record permanently that Medicaid/public-payer Under-21 inpatient psych
+   claims require an independent-team Certificate of Need (42 CFR §§ 441.152,
+   441.153; 456.160). Flag any police-threatened, unconsented, or parent-
+   initiated admission as CONTESTED / NON-VOLUNTARY so it cannot later be
+   recycled unchallenged to support adult plenary guardianship or rep-payee
+   control.
+
+========================================================================
+PRESERVATION & WRITTEN RESPONSE
+========================================================================
+Preserve contiguous T-60m to T+15m corridor CCTV, nursing flowsheets,
+valuables logs, PVR scans, and ASTM E2147-18 EHR audit trails (Barnes v. Felix,
+605 U.S. 73). Reply strictly in writing to: [EMAIL].
+
+Patient / Youth / Agent Signature: __________________  Date: [YYYY-MM-DD]
+```
+
 ---
 **FIRST TURN INSTRUCTION FOR THE AI MODEL:** Acknowledge that this zero-PII CC0 pack is loaded. Do NOT give individualized legal advice or lecture; ask the user for anonymized facts (never SSNs/raw IDs) and immediately draft the relevant notice, preservation hold, or escalation checklist with `[BRACKETED]` placeholders.

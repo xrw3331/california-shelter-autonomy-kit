@@ -16,7 +16,8 @@
 - [5. Staff Liability & Fraud OPSEC](templates/05-staff-liability-and-whistleblower-opsec.md)
 - [6. Zero-Battery Wallet Card](templates/06-printable-zero-battery-wallet-card.md)
 - [7. Hospital SB 1152 Discharge & Anti-R&B-Loan Notice](templates/07-sb1152-hospital-discharge-and-anti-rb-loan-notice.md)
+- [8. ER Phone, Clean Valuables, Anti-Catheter & Youth Psych-Objection Notice](templates/08-er-phone-retention-valuables-and-anti-coercive-catheter-notice.md)
 
 ## Companion Hubs
-- [Universal Institutional Autonomy Shield v2.5](https://xrw3331.github.io/institutional-autonomy-shield/)
+- [Universal Institutional Autonomy Shield v2.6](https://xrw3331.github.io/institutional-autonomy-shield/)
 - [NYC Shelter Rights Kit v4.2](https://xrw3331.github.io/nyc-shelter-rights-kit/)

@@ -10,7 +10,7 @@ Zero-PII CC0 toolkit covering Cal. Penal Code § 632 wiretap OPSEC, FEHA/Unruh S
 
 > **OPSEC & Procedural Alert:** ALL-PARTY WIRETAP ALERT (Cal. Penal Code § 632): California prohibits recording confidential conversations without ALL parties' consent (criminal misdemeanor/felony + $2,500+/violation statutory damages!). NEVER secretly record. Demand written ADA/Unruh text channels. CRD Right-to-Sue: Under Gov't Code § 12965, decide deliberately between agency investigation vs. immediate court right-to-sue notice.
 
-## Included Blank Zero-PII Templates (`7` Templates + Zero-Battery Wallet Card)
+## Included Blank Zero-PII Templates (`8` Templates + Zero-Battery Wallet Card)
 - [1. Single-Room & Anti-Bullying RA](templates/01-single-room-and-anti-bullying-ra.md)
 - [2. Menu/Service Parity & T-60m](templates/02-menu-service-parity-and-t60m-hold.md)
 - [3. PAD & AI-Scribe Audit](templates/03-pad-and-ai-scribe-audit-demand.md)
@@ -18,12 +18,13 @@ Zero-PII CC0 toolkit covering Cal. Penal Code § 632 wiretap OPSEC, FEHA/Unruh S
 - [5. Staff Liability & Fraud OPSEC](templates/05-staff-liability-and-whistleblower-opsec.md)
 - [6. Zero-Battery Wallet Card](templates/06-printable-zero-battery-wallet-card.md)
 - [7. Hospital SB 1152 Discharge & Anti-R&B-Loan Notice](templates/07-sb1152-hospital-discharge-and-anti-rb-loan-notice.md)
+- [8. ER Phone, Clean Valuables, Anti-Catheter & Youth Psych-Objection Notice](templates/08-er-phone-retention-valuables-and-anti-coercive-catheter-notice.md)
 
 ## Global 11-Region Citizen-Shield Directory
 
 | Region / Hub | Live Offline-Ready Web App (GitHub Pages) | Public Google Doc Guide (CC0) |
 | :--- | :--- | :--- |
-| **Universal 50-State & Global Hub** | [Institutional Autonomy Shield v2.5](https://xrw3331.github.io/institutional-autonomy-shield/) | [GitHub Source](https://github.com/xrw3331/institutional-autonomy-shield) |
+| **Universal 50-State & Global Hub** | [Institutional Autonomy Shield v2.6](https://xrw3331.github.io/institutional-autonomy-shield/) | [GitHub Source](https://github.com/xrw3331/institutional-autonomy-shield) |
 | **NYC & New York State** | [NYC Shelter Rights Kit v4.2](https://xrw3331.github.io/nyc-shelter-rights-kit/) | [NYC Public Guide Doc](https://docs.google.com/document/d/11RgFC3c6n6eGHvLrOtFt5uGN_9n92c6k8PunnwDD3T4/edit) |
 | **Chicago & Illinois (`US-IL`)** | [chicago-il-shelter-autonomy-kit](https://xrw3331.github.io/chicago-il-shelter-autonomy-kit/) | [Public Guide Doc](https://docs.google.com/document/d/1aOMhPvshvsx5Z7eGVnP97cTSHcp52rGSCtZ92zJzsIM/edit) |
 | **California (SF & LA) (`US-CA`)** | [california-shelter-autonomy-kit](https://xrw3331.github.io/california-shelter-autonomy-kit/) | [Public Guide Doc](https://docs.google.com/document/d/13ArwHyB38XQgXTOofUtVdvCF-nc7xuLtR7BkFumgbxk/edit) |
